@@ -1,0 +1,1 @@
+处理看板前，阅读看板目录中的 [AGENTS.md](../AGENTS.md) 和 [使用说明.md](../使用说明.md)。只在指定项目初始化或更新。使用 Python 3.9+ 执行 `board.py`，通过 `draft --json` 取得独立候选和原版本。校验候选后再用该原版本执行 `apply`，最后重新 `check`。仅记录已核实事实，禁止代签或覆盖冲突。工具开发时在仓库根目录运行 `python -B -m unittest discover -s tests -v`。
